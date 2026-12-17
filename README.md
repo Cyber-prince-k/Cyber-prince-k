@@ -13,8 +13,8 @@
 - 🎓 Bachelor of Science (Hons) in Computing and Information Systems
 - 🎓 Advanced Diploma in Computing and Information Systems
 - 🎓 Diploma in Computing and Information Systems
-- 💻 Passionate about frontend and full-stack development in web, mobile and desktop appliactions
-- 🗄️ Interested in database design, SQL, Oracle, and information systems
+- 💻 full-stack developer in web, mobile and desktop appliactions
+- 🗄️ database design, MySql, Oracle, postgres configuration and information systems
 - 🔧 Interested in Arduino, ESP32, RFID, sensors, relays, and automation
 - 🛠️ Skilled in computer troubleshooting and technical support
 - 📍 Based in Zomba, Malawi
